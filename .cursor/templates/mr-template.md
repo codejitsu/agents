@@ -7,7 +7,7 @@ Perform autonomous deep research across multiple dimensions to provide evidence-
 
 ## Research Query Structure
 
-**Primary Focus**: \[INSERT YOUR MULTI-AGENT SYSTEM CONCEPT HERE\]  
+**Primary Focus**: "Transform the employee experience from day one while revolutionizing HR operations through intelligent multiagent orchestration."
 **Example**: "Customer Support AI Agent System using CrewAI framework for SaaS companies"
 
 ## Research Dimensions \- Investigate All Areas Below:
